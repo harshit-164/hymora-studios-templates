@@ -102,17 +102,17 @@ const html = `<a class="skip" href="#main">Skip to content</a>
   <div class="grid g2">
     <div class="form glass reveal">
       <form data-enquiry>
-        <label>Name</label><input name="name" required aria-required="true" placeholder="Your name">
-        <label>Phone</label><input name="phone" required inputmode="tel" aria-required="true" placeholder="10-digit mobile">
-        <label>Email</label><input name="email" type="email" placeholder="you@email.com">
-        <label>Service needed</label><select name="service"><option>General Enquiry</option><option>CNC Machining</option><option>Sheet Metal</option><option>Assembly</option><option>QA Lab</option><option>Packaging</option><option>Export</option></select>
-        <label>Message</label><textarea name="message" rows="3" placeholder="Tell us what you need"></textarea>
+        <label for="enquiry-name">Name</label><input id="enquiry-name" name="name" required aria-required="true" placeholder="Your name">
+        <label for="enquiry-phone">Phone</label><input id="enquiry-phone" name="phone" required inputmode="tel" aria-required="true" placeholder="10-digit mobile">
+        <label for="enquiry-email">Email</label><input id="enquiry-email" name="email" type="email" placeholder="you@email.com">
+        <label for="enquiry-service">Service needed</label><select id="enquiry-service" name="service"><option>General Enquiry</option><option>CNC Machining</option><option>Sheet Metal</option><option>Assembly</option><option>QA Lab</option><option>Packaging</option><option>Export</option></select>
+        <label for="enquiry-message">Message</label><textarea id="enquiry-message" name="message" rows="3" placeholder="Tell us what you need"></textarea>
         <button class="btn" type="submit">Send Enquiry</button>
         <p class="form-msg" id="form-msg" role="status" aria-live="polite"></p>
       </form>
     </div>
     <div class="reveal">
-      <div class="map"><iframe src="https://www.google.com/maps?q=Ambattur, Chennai&output=embed" width="100%" height="300" style="border:0" loading="lazy"></iframe></div>
+      <div class="map"><iframe title="Business location map" src="https://www.google.com/maps?q=Ambattur, Chennai&output=embed" width="100%" height="300" style="border:0" loading="lazy"></iframe></div>
       <p style="margin-top:16px">📍 Ambattur, Chennai &nbsp; • &nbsp; 📞 <a href="tel:+919999999999">+91 99999 99999</a> &nbsp; • &nbsp; 💬 <a class="wa" data-wa="Hi, I need help." style="color:var(--acc2)">WhatsApp</a></p>
     </div>
   </div>
